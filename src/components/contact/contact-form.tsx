@@ -170,7 +170,7 @@ export function ContactForm({ initialInterest = "" }: { initialInterest?: string
     } catch {
       toast({
         title: "Could not send the message",
-        description: "Please try again, or email hello@sable.studio directly.",
+        description: "Please try again, or email hello@jawadiftikhar.com directly.",
         variant: "error",
       });
     } finally {
@@ -193,8 +193,8 @@ export function ContactForm({ initialInterest = "" }: { initialInterest?: string
         <p className="mt-6 max-w-md text-sm leading-relaxed text-muted">
           Your note is with the studio. We read every enquiry ourselves and will reply within one to
           two working days. If it is urgent, write to{" "}
-          <a href="mailto:hello@sable.studio" className="text-ink underline underline-offset-2">
-            hello@sable.studio
+          <a href="mailto:hello@jawadiftikhar.com" className="text-ink underline underline-offset-2">
+            hello@jawadiftikhar.com
           </a>
           .
         </p>

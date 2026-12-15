@@ -28,7 +28,7 @@ export function GET() {
   <description>${escapeXml(post.excerpt)}</description>
   <pubDate>${new Date(post.date).toUTCString()}</pubDate>
   <category>${escapeXml(post.category)}</category>
-  <author>hello@sable.studio (${escapeXml(post.author.name)})</author>
+  <author>hello@jawadiftikhar.com (${escapeXml(post.author.name)})</author>
 </item>`;
     })
     .join("\n");

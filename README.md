@@ -4,7 +4,7 @@ A premium, fully responsive business portfolio website for a creative studio, ag
 
 This is a **free website template you can download, customise and deploy** for your own studio, agency, freelance practice or client project.
 
-[Live demo](https://jawadiftikhar-dev.github.io/sable-creative-studio/) · [Download the source](https://github.com/jawadiftikhar-dev/sable-creative-studio) · [Hire the developer](https://www.jawadiftikhar.com#contact)
+[Live demo](https://sable.jawadiftikhar.com/) · [Download the source](https://github.com/jawadcraft/sable-creative-studio-template) · [Hire the developer](https://www.jawadiftikhar.com#contact)
 
 ![Sable website preview](./public/og.png)
 
@@ -77,9 +77,11 @@ The repository includes a GitHub Actions workflow at `.github/workflows/pages.ym
 npm run build:pages
 ```
 
-This creates a static export in `out/` using the `/sable-creative-studio` base path. The workflow deploys that export to GitHub Pages whenever `main` is updated.
+This creates a static export in `out/` for the custom domain `sable.jawadiftikhar.com`. The workflow deploys that export to GitHub Pages whenever `main` is updated.
 
-For a custom domain or a different repository name, update `PAGES_BASE_PATH`, `NEXT_PUBLIC_SITE_URL` and the values in `src/data/site.ts`.
+The custom domain is configured in GitHub Pages and in `public/CNAME`. Its DNS record is a `CNAME` from `sable` to `jawadcraft.github.io`.
+
+For a different domain or repository, update `NEXT_PUBLIC_SITE_URL`, `public/CNAME`, the GitHub Pages custom-domain setting and the values in `src/data/site.ts`. Set `PAGES_BASE_PATH` only when deploying to a project subpath instead of a custom domain.
 
 ### Static demo vs full integration
 

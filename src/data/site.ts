@@ -2,8 +2,8 @@ export const siteConfig = {
   name: "Sable",
   legalName: "Sable Creative Studio (Pvt.) Ltd.",
   tagline: "Independent creative studio",
-  githubRepo: "https://github.com/jawadiftikhar-dev/sable-creative-studio",
-  liveDemo: "https://jawadiftikhar-dev.github.io/sable-creative-studio/",
+  githubRepo: "https://github.com/jawadcraft/sable-creative-studio-template",
+  liveDemo: "https://sable.jawadiftikhar.com/",
   author: {
     name: "Jawad Iftikhar",
     website: "https://www.jawadiftikhar.com",
@@ -23,7 +23,7 @@ export const siteConfig = {
     },
   ],
   socials: [
-    { label: "GitHub", href: "https://github.com/jawadiftikhar-dev" },
+    { label: "GitHub", href: "https://github.com/jawadcraft" },
     { label: "Website", href: "https://www.jawadiftikhar.com" },
     { label: "Projects", href: "https://www.jawadiftikhar.com/projects" },
   ],

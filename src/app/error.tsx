@@ -52,7 +52,7 @@ export default function Error({
           </div>
         </div>
         <div className="border-t border-line pt-5 text-[0.6rem] tracking-[0.08em] text-muted uppercase">
-          If it keeps happening, tell us at hello@sable.studio.
+          If it keeps happening, tell us at hello@jawadiftikhar.com.
         </div>
       </div>
     </section>

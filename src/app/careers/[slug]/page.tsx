@@ -182,8 +182,8 @@ export default async function JobPage({ params }: { params: Promise<{ slug: stri
                   Sable is an equal opportunity employer. We welcome applications regardless of
                   background, identity, disability or age. If you need an adjustment to apply,
                   email{" "}
-                  <a href="mailto:careers@sable.studio" className="text-ink underline underline-offset-2">
-                    careers@sable.studio
+                  <a href="mailto:hello@jawadiftikhar.com" className="text-ink underline underline-offset-2">
+                    hello@jawadiftikhar.com
                   </a>
                   .
                 </p>

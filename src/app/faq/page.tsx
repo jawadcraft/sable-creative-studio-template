@@ -42,7 +42,7 @@ export default function FaqPage() {
           { label: "Answers", value: `${faqs.length} and counting` },
           { label: "Topics", value: `${faqCategories.length - 1} groups` },
           { label: "Search", value: "By words or category" },
-          { label: "Still stuck", value: "hello@sable.studio" },
+          { label: "Still stuck", value: "hello@jawadiftikhar.com" },
         ]}
       />
 

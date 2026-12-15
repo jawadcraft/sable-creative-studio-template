@@ -67,7 +67,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json(
-      { error: "We could not send your application. Please email careers@sable.studio." },
+      { error: "We could not send your application. Please email hello@jawadiftikhar.com." },
       { status: 502 },
     );
   }

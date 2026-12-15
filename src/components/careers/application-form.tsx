@@ -96,7 +96,7 @@ export function ApplicationForm({
     } catch {
       toast({
         title: "Could not send application",
-        description: "Please try again, or email careers@sable.studio.",
+        description: "Please try again, or email hello@jawadiftikhar.com.",
         variant: "error",
       });
     } finally {

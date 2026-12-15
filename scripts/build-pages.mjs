@@ -71,12 +71,11 @@ try {
     env: {
       ...process.env,
       PAGES_EXPORT: "true",
-      PAGES_BASE_PATH: process.env.PAGES_BASE_PATH ?? "/sable-creative-studio",
-      NEXT_PUBLIC_BASE_PATH: process.env.PAGES_BASE_PATH ?? "/sable-creative-studio",
+      PAGES_BASE_PATH: process.env.PAGES_BASE_PATH ?? "",
+      NEXT_PUBLIC_BASE_PATH: process.env.PAGES_BASE_PATH ?? "",
       NEXT_PUBLIC_STATIC_EXPORT: "true",
       NEXT_PUBLIC_SITE_URL:
-        process.env.NEXT_PUBLIC_SITE_URL ??
-        "https://jawadiftikhar-dev.github.io/sable-creative-studio",
+        process.env.NEXT_PUBLIC_SITE_URL ?? "https://sable.jawadiftikhar.com",
     },
   });
 

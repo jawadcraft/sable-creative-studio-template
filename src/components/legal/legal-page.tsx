@@ -27,7 +27,7 @@ export function LegalPage({
         breadcrumbs={[{ label: document.title }]}
         meta={[
           { label: "Updated", value: document.updated },
-          { label: "Applies to", value: "sable.studio and our services" },
+          { label: "Applies to", value: "sable.jawadiftikhar.com and our services" },
           { label: "Entity", value: "Sable Creative Studio (Pvt.) Ltd." },
           { label: "Jurisdiction", value: "Pakistan" },
         ]}

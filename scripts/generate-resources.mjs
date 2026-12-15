@@ -194,7 +194,7 @@ for (const resource of resources) {
   cover.drawText("A practical studio guide", { x: 48, y: titleY - 12, size: 11, font: regular, color: colors.white, opacity: 0.55 });
   cover.drawRectangle({ x: 48, y: 108, width: width - 96, height: 1, color: colors.white, opacity: 0.2 });
   cover.drawText("FREE EDITION", { x: 48, y: 80, size: 8, font: bold, color: colors.white, opacity: 0.7, characterSpacing: 1.4 });
-  cover.drawText("sable.studio", { x: width - 128, y: 80, size: 8, font: regular, color: colors.white, opacity: 0.7 });
+  cover.drawText("sable.jawadiftikhar.com", { x: width - 172, y: 80, size: 8, font: regular, color: colors.white, opacity: 0.7 });
   cover.drawText("AMSTERDAM / NEW YORK", { x: 48, y: 58, size: 7, font: regular, color: colors.white, opacity: 0.35, characterSpacing: 1 });
 
   // Page 2 - context
@@ -276,7 +276,7 @@ for (const resource of resources) {
     page5.drawRectangle({ x: 48, y: height - 250 - i * 44, width: width - 96, height: 0.5, color: colors.white, opacity: 0.15 });
   }
   page5.drawText("If you use this, tell us what changed.", { x: 48, y: 140, size: 10, font: regular, color: colors.white, opacity: 0.65 });
-  page5.drawText("hello@sable.studio  /  sable.studio", { x: 48, y: 116, size: 9, font: bold, color: colors.white, opacity: 0.85 });
+  page5.drawText("hello@jawadiftikhar.com  /  sable.jawadiftikhar.com", { x: 48, y: 116, size: 8, font: bold, color: colors.white, opacity: 0.85 });
   page5.drawText("Use freely. Adapt thoughtfully. Do not resell.", { x: 48, y: 92, size: 7, font: regular, color: colors.white, opacity: 0.35 });
   page5.drawText("05", { x: width - 56, y: 48, size: 8, font: mono, color: colors.white, opacity: 0.5 });
 

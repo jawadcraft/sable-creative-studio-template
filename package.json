@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "description": "Free premium Next.js creative studio website template with a full portfolio, case studies, blog, careers and resources. Built by Jawad Iftikhar.",
-  "homepage": "https://jawadiftikhar-dev.github.io/sable-creative-studio/",
+  "homepage": "https://sable.jawadiftikhar.com/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jawadiftikhar-dev/sable-creative-studio.git"
+    "url": "https://github.com/jawadcraft/sable-creative-studio-template.git"
   },
   "bugs": {
-    "url": "https://github.com/jawadiftikhar-dev/sable-creative-studio/issues"
+    "url": "https://github.com/jawadcraft/sable-creative-studio-template/issues"
   },
   "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
   "license": "MIT",

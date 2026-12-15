@@ -108,7 +108,7 @@ export default function GlobalError({
             </div>
           </div>
           <p style={{ color: "#5D5D57", fontSize: 10, letterSpacing: "0.08em", textTransform: "uppercase" }}>
-            {error.digest ? `Reference ${error.digest}` : "If this continues, hello@sable.studio"}
+            {error.digest ? `Reference ${error.digest}` : "If this continues, hello@jawadiftikhar.com"}
           </p>
         </main>
       </body>
