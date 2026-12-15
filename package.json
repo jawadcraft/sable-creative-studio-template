@@ -32,7 +32,8 @@
     "typecheck": "tsc --noEmit",
     "check": "npm run lint && npm run typecheck && npm run build",
     "build:pages": "node scripts/build-pages.mjs",
-    "generate:resources": "node scripts/generate-resources.mjs"
+    "generate:resources": "node scripts/generate-resources.mjs",
+    "qa": "node scripts/qa.mjs"
   },
   "engines": {
     "node": ">=20"

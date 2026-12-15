@@ -136,3 +136,11 @@ The source code is MIT licensed. Free to use, adapt and build on. A credit is ap
 Imagery and downloadable documents are © Jawad Iftikhar. Fonts and icons retain their own open-source licences. See [`ASSET-LICENSES.md`](./ASSET-LICENSES.md) for details.
 
 Designed and developed by **[Jawad Iftikhar](https://www.jawadiftikhar.com)**.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of Sable and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.

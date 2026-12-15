@@ -41,3 +41,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# --- standard ignores ---
+node_modules/
+dist/
+out/
+.next/
+.env
+*.log
+.playwright-mcp/
+.git__nested_bak/
