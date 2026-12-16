@@ -1,5 +1,8 @@
 # Sable – Free Next.js Creative Studio Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/sable-creative-studio-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/sable-creative-studio-template).
+
 A premium, fully responsive business portfolio website for a creative studio, agency or consultancy. Built with **Next.js App Router, TypeScript, Tailwind CSS, Framer Motion and Lucide**.
 
 This is a **free website template you can download, customise and deploy** for your own studio, agency, freelance practice or client project.
