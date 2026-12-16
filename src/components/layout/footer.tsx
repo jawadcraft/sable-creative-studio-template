@@ -260,6 +260,7 @@ export function Footer() {
               >
                 View source on GitHub
               </a>
+                <a className="text-ink underline underline-offset-2 hover:text-electric" href="https://docs.jawadiftikhar.com/docs/sable.html">Documentation</a>
             </p>
           </div>
         </div>

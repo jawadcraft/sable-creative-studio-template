@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/sable-creative-studio-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/sable-creative-studio-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/sable.html](https://docs.jawadiftikhar.com/docs/sable.html) - setup, customisation, deployment and connecting real data.
 
 A premium, fully responsive business portfolio website for a creative studio, agency or consultancy. Built with **Next.js App Router, TypeScript, Tailwind CSS, Framer Motion and Lucide**.
 
