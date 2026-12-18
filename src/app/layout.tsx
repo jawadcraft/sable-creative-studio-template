@@ -50,7 +50,6 @@ export const metadata: Metadata = {
     "Jawad Iftikhar",
   ],
   alternates: {
-    canonical: "/",
     types: { "application/rss+xml": `${siteUrl}/feed.xml` },
   },
   openGraph: {

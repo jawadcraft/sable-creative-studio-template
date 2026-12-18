@@ -20,7 +20,7 @@ import { pageMetadata } from "@/lib/seo";
 import { formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Independent creative studio",
+  title: "Free Creative Studio & Agency Website Template",
   description:
     "Sable is an independent creative studio shaping brands, digital products and experiences. The site is also a free Next.js studio website template you can download and customise.",
   path: "/",

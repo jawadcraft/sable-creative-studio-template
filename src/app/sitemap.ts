@@ -33,43 +33,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticRoutes.map((route) => ({
-      url: `${siteUrl}${route.path}`,
+      url: `${siteUrl}${route.path === "/" ? "/" : `${route.path}/`}`,
       lastModified: now,
       changeFrequency: (route.path === "/" ? "weekly" : "monthly") as "weekly" | "monthly",
       priority: route.priority,
     })),
     ...services.map((service) => ({
-      url: `${siteUrl}/services/${service.slug}`,
+      url: `${siteUrl}/services/${service.slug}/`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
     ...projects.map((project) => ({
-      url: `${siteUrl}/portfolio/${project.slug}`,
+      url: `${siteUrl}/portfolio/${project.slug}/`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
     ...projects.map((project) => ({
-      url: `${siteUrl}/case-studies/${project.slug}`,
+      url: `${siteUrl}/case-studies/${project.slug}/`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
     ...posts.map((post) => ({
-      url: `${siteUrl}/blog/${post.slug}`,
+      url: `${siteUrl}/blog/${post.slug}/`,
       lastModified: new Date(post.date),
       changeFrequency: "yearly" as const,
       priority: 0.5,
     })),
     ...jobs.map((job) => ({
-      url: `${siteUrl}/careers/${job.slug}`,
+      url: `${siteUrl}/careers/${job.slug}/`,
       lastModified: new Date(job.posted),
       changeFrequency: "weekly" as const,
       priority: 0.5,
     })),
     ...resources.map((resource) => ({
-      url: `${siteUrl}/resources/${resource.slug}`,
+      url: `${siteUrl}/resources/${resource.slug}/`,
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.5,
